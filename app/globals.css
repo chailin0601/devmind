@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Syne:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-base: #0d0f14;
+  --bg-surface: #111318;
+  --bg-elevated: #161921;
+  --bg-input: #0d0f14;
+  --border-subtle: #1f2128;
+  --border-dim: #252a35;
+  --border-active: #3d4470;
+  --text-primary: #e8eaf0;
+  --text-secondary: #9ca3b0;
+  --text-muted: #4b5563;
+  --accent: #818cf8;
+  --accent-dim: #2d3560;
+  --accent-hover: #a5b4fc;
+  --green: #22c55e;
+  --red: #f87171;
+  --font-ui: 'Syne', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-ui);
+  height: 100%;
+  overflow: hidden;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-dim); border-radius: 2px; }
+
+/* Syntax highlight tokens */
+.tok-kw  { color: #818cf8; }
+.tok-fn  { color: #60a5fa; }
+.tok-str { color: #86efac; }
+.tok-ty  { color: #f9a8d4; }
+.tok-nb  { color: #fdba74; }
+.tok-cm  { color: #374151; }
